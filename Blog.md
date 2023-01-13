@@ -61,12 +61,30 @@ Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de directeur v
 
 ### Insights bezoek & interview
 
-Na het bezoeken van het museum en interview met Peter Slosse kon ik een aantal nuttig insights noteren. Sommige van deze bevindingen waren minder relevant voor het project maar de meeste insights brachten grote opportuniteiten naar voor. Deze insights werden ordelijk bijgehouden op een [Figjam board](https://www.figma.com/file/1ssq2BM6Zi0g58kGlg8Av2/insights-interview-en-bezoek?node-id=0%3A1&t=ots2snaWPgwzjj8W-1)  waardoor ik een handig overzicht kon creëren over allerlei mogelijk opportunities.
+Na het bezoeken van het museum en interview met Peter Slosse kon ik een aantal nuttig insights noteren, sommige van deze bevindingen waren minder relevant voor het project maar de meeste insights brachten grote opportuniteiten naar voor. Deze insights werden ordelijk bijgehouden op een [Figjam board](https://www.figma.com/file/1ssq2BM6Zi0g58kGlg8Av2/insights-interview-en-bezoek?node-id=0%3A1&t=ots2snaWPgwzjj8W-1)  waardoor ik een handig overzicht kon creëren over allerlei mogelijk opportunities.
 
 <img width="877" alt="image" src="https://user-images.githubusercontent.com/91077563/212399383-2a860c31-c33d-423c-bb61-a38dd1f8095e.png">
 
+Hieronder worden de belangrijkste insights opgelijst.
+
+* Er wordt gebruik gemaak van RFID chips om de ervaring te personaliseren en interactief te maken
+* De beloofde interactie viel persoonlijk wat tegen/kan verbeterd worden.
+* Objecten in het museum vallen een beetje in de schaduw door de donkere vitrines en kleine teksten.
+* Het ontmoeten van een ooggetuige leek me enorm interactief maar  ik bleef wat op mijn honger zitten.
+* Bezoekers worden enorm aangetrokken tot bewegende beelden en zijn hier heel enthousiast over.
+* Het museum wil nog steeds objecten tentoonstellen en vindt het jammer dat de objecten wat in de schaduw vallen.
+* Grote groepen zorgen vaak voor overlast bij individuele bezoekers.
+* Sommige bezoekers vinden objecten minder interessant omdat er geen enorm verhaal blijkt achter te zitten (terwijl dit vaak wel zo is)
+* Sommige bezoekers vinden objecten minder interessant omdat er geen beweging in zit.
 
 
 
 ### Final concept
 
+Na het verkrijgen van insights en opportunities kon ik aan de slag gaan met het maken van mijn finale concept aan de hand van onderstaande core project statement.
+
+** How can I make sure that the objects on display in the museum don’t end up in the shadows and corners of the museum while not interfering with the films and stories on display in order to accommodate every visitor of the museum?**
+
+Bovenstaand probleem wil ik gaan oplossen door (sommige) objecten in het museum als het ware tot leven te brengen. Zo worden deze objecten dynamischer en springen ze meer in het oog, ook kan er aan de hand van video en/of geluid een breder verhaal verteld worden over deze objecten.
+
+De bedoeling is om belangrijke objecten met een speciale achtergrond voor te stellen aan de hand van een 3D model. Deze objecten worden volledig nagemaakt in een 3D omgeving, zo kunnen bezoekers inzoomen op kleine details, een cross section zien van bepaalde voorwerpen of enkele voorwerpen in actie zien. Deze 3d models worden ondersteund door bijgevoegde tekst of spraak die de werking, verhaal of feitjes van het object uitleggen.
