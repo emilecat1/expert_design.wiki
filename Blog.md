@@ -49,6 +49,8 @@ Tijdens het bezoek had ik ook graag enkele vragen gesteld aan werknemers van het
 * Wat is je persoonlijke favoriete installatie in het museum?
 * Wat vind jij persoonlijk het meest boeiende, emotionele, grappige verhaal in het museum?
 
+Het transcript van het afgenomen interview is [hier](https://docs.google.com/document/d/1Qit1d17QjPrWm0JsjeXgXg1xvU8M21EY3H4pEfkyNhk/edit?usp=sharing) te vinden.
+
 
 ### Contact IFFM
 
@@ -58,6 +60,8 @@ Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de directeur v
 
 
 ### Insights bezoek & interview
+
+
 
 ### Final concept
 
