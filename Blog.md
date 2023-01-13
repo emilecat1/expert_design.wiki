@@ -56,7 +56,7 @@ Het transcript van het afgenomen interview is [hier](https://docs.google.com/doc
 
 Zoals eerder vermeld ging het bezoeken van het museum niet zonder problemen, wanneer ik online een ticket wou kopen werd ik begroet met een tekst die me uitlegde dat het museum heel de maand gesloten zou zijn voor enkele restauratiewerken. Aangezien dit museumbezoek best wel belangrijk was voor het project besloot ik om contact op te nemen met het museum.
 
-Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de directeur van het IFFM. Dankzij hem kreeg ik de kans om het museum toch een kort bezoek te kunnen brengen, er werd ook nog wat tijd vrijgemaakt na het bezoek om het interview af te kunnen leggen.
+Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de zakelijke leider van het IFFM. Dankzij hem kreeg ik de kans om het museum toch een kort bezoek te kunnen brengen, er werd ook nog wat tijd vrijgemaakt na het bezoek om het interview af te kunnen leggen.
 
 
 ### Insights bezoek & interview
