@@ -83,7 +83,7 @@ Hieronder worden de belangrijkste insights opgelijst.
 
 Na het verkrijgen van insights en opportunities kon ik aan de slag gaan met het maken van mijn finale concept aan de hand van onderstaande core project statement.
 
-** How can I make sure that the objects on display in the museum don’t end up in the shadows and corners of the museum while not interfering with the films and stories on display in order to accommodate every visitor of the museum? **
+**How can I make sure that the objects on display in the museum don’t end up in the shadows and corners of the museum while not interfering with the films and stories on display in order to accommodate every visitor of the museum?**
 
 Bovenstaand probleem wil ik gaan oplossen door (sommige) objecten in het museum als het ware tot leven te brengen. Zo worden deze objecten dynamischer en springen ze meer in het oog, ook kan er aan de hand van video en/of geluid een breder verhaal verteld worden over deze objecten.
 
