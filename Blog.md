@@ -1,4 +1,4 @@
-#Week 1
+# Week 1
 
 De eerste week van deze expert opdracht draaide volledig rond het zoeken van een haalbaar maar uitdagend concept om zo mijn design skills zo goed mogelijk te kunnen gebruiken en showcasen.
 
