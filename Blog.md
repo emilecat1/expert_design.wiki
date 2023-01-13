@@ -61,6 +61,11 @@ Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de directeur v
 
 ### Insights bezoek & interview
 
+Na het bezoeken van het museum en interview met Peter Slosse kon ik een aantal nuttig insights noteren. Sommige van deze bevindingen waren minder relevant voor het project maar de meeste insights brachten grote opportuniteiten naar voor. Deze insights werden ordelijk bijgehouden op een [Figjam board](https://www.figma.com/file/1ssq2BM6Zi0g58kGlg8Av2/insights-interview-en-bezoek?node-id=0%3A1&t=ots2snaWPgwzjj8W-1)  waardoor ik een handig overzicht kon creëren over allerlei mogelijk opportunities.
+
+<img width="877" alt="image" src="https://user-images.githubusercontent.com/91077563/212399383-2a860c31-c33d-423c-bb61-a38dd1f8095e.png">
+
+
 
 
 ### Final concept
