@@ -20,7 +20,39 @@ Na wat brainstormen kwam ik op het idee om een welkom scherm te maken voor de be
 
 De bedoeling was om zo de mensen een korte, luchtige en interessante intro te geven tot het zware leed van de oorlog. De verhalen zijn ook vervangbaar zo kan het museum de verhalen gaan wisselen wanneer er nieuwe dingen tentoongesteld worden en er zo nieuwe verhalen in de kijker gezet moeten worden.
 
+Zo kon ik aan de slag gaan met het maken van een installatie, videos en projecties.
+
 Voor ik het concept volledig afrond had ik graag nog een bezoek gebracht aan het museum om me zo helemaal te kunnen plaatsen in hun verhaal en intenties jammer genoeg ging dit niet zo vlot als gedacht maar hier wordt er later meer over verteld.
 
 ### feedback
+
+Tijdens de eerste feedback met mijn coach werden er heel wat twijfels bevestigd, zo was ik niet zeker over hoe ik de installatie zelf werkende ging maken ik vroeg me ook af in hoe verre ik deze installatie in echt echt zou moeten namaken. 
+
+Uiteindelijk werd er besloten om de installatie niet in het echt te maken maar deze voor te stellen aan de hand van een high end mockup die in blender wordt opgemaakt.
+
+Ook het concept zelf was nog niet helemaal goed, zo zijn de 3 knoppen om het verhaal te kiezen niet zo heel interactief en was er al een scherm in het museum die de bezoekers een intro geeft voor het museum.
+
+Kortom ik bedacht een oplossing voor een probleem die er niet echt is, daarom werd mijn bezoek aan het museum een belangrijk kantelpunt tijdens deze opdracht.
+
+### voorbereiden IFFM bezoek
+
+Zoals eerder gezegd besloot ik een bezoek te brengen aan het IFFM om me zo helemaal te kunnen plaatsen in het verhaal van het museum, Zo kan ik een digitaal product ontwerpen die volledig bij het museum past. Het bezoek kan ook handig zijn om enkele opportuniteiten in het museum te vinden, zo kan ik misschien problemen met huidige installaties vaststellen of plekken vinden waar er nog geen toewijding is aan een interactief verhaal.
+
+
+Tijdens het bezoek had ik ook graag enkele vragen gesteld aan werknemers van het museum zelf, daarom besloot ik om vooraf een aantal korte interview vragen op te stellen.
+
+* Zijn er installaties in het museum die veel succes hebben/veel aandacht krijgen van bezoekers?
+* Zijn er installaties die minder aandacht krijgen of soms worden overgeslaan?
+* Zijn er problemen bij huidige installaties waar er oplossingen voor gezocht worden?
+* Zijn er algemene problemen die soms optreden bij een bezoek aan het museum?
+* Zijn er verhalen of objecten in het museum die momenteel niet genoeg in de kijker staan volgens jou of de bezoekers?
+* Wat is je persoonlijke favoriete installatie in het museum?
+* Wat vind jij persoonlijk het meest boeiende, emotionele, grappige verhaal in het museum?
+
+
+### Contact IFFM
+
+Zoals eerder vermeld ging het bezoeken van het museum niet zonder problemen, wanneer ik online een ticket wou kopen werd ik begroet met een tekst die me uitlegde dat het museum heel de maand gesloten zou zijn voor enkele restauratiewerken. Aangezien dit museumbezoek best wel belangrijk was voor het project besloot ik om contact op te nemen met het museum.
+
+Na wat mails en telefoontjes kwam ik in contact met Peter Slosse, de directeur van het IFFM. Ik vroeg hem of er enige mogelijkheid was om het museum ondanks de restauratie toch te kunnen bezoeken, er werd ook afgesproken om na het bezoek nog een even tijd vrij te maken voor het interview
 
