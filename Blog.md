@@ -125,7 +125,9 @@ Om een video te maken die bij het verhaal en de tijd van het museum past besloot
 Zo zocht ik voorbeelden rond het animeren van maps, tot leven brengen van afbeeldingen en tijdlijnen. Een grote inspiratiebron was een youtube serie van VOX die heel vaak gebruik maakt van animated maps iets wat ik heel interessant en leuk vind om een verhaal mee te vertellen.
 
 [VOX atlas/animated maps](https://www.youtube.com/watch?v=L7INxfISGFs&list=PLJ8cMiYb3G5e4MOmzf-piIWQb4INRW18g&index=2)
+
 [usage of old footage](https://www.youtube.com/watch?v=5HRU5yonyK8&list=LL&index=4&t=164s)
+
 [animating images](https://www.youtube.com/watch?v=7a_u5w6q5KE&list=LL&index=8&t=77s)
 
 ## Styleframes
@@ -143,6 +145,7 @@ Aangezien de video mensen moet informeren over de eerste wereldoorlog is het bel
 Na heel wat research kwam ik uiteindelijk uit bij een aantal archieven die heel wat materiaal uit deze periode hadden bijgehouden. Zo werden de sites van het IWM en de National Archives catalog mijn meest bezochte sites deze week.
 
 [IWM](https://www.iwm.org.uk/)
+
 [National Archives](https://catalog.archives.gov/)
 
 
@@ -170,4 +173,5 @@ Dit script werd ingelezen en zo gebruikt om de tempo van de video te gaan bepale
 ### voorlopige resultaten
 
 [video iteratie 1](https://youtu.be/Q1G4BROM_Pw)
+
 [video iteratie 2](https://youtu.be/BCp1F8Ec5AM)
