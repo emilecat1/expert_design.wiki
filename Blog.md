@@ -77,14 +77,97 @@ Hieronder worden de belangrijkste insights opgelijst.
 * Sommige bezoekers vinden objecten minder interessant omdat er geen enorm verhaal blijkt achter te zitten (terwijl dit vaak wel zo is)
 * Sommige bezoekers vinden objecten minder interessant omdat er geen beweging in zit.
 
+# Week 2
 
+## Final concept
 
-### Final concept
-
-Na het verkrijgen van insights en opportunities kon ik aan de slag gaan met het maken van mijn finale concept aan de hand van onderstaande core project statement.
+Na het verkrijgen van insights, opportunities en een laatste gesprek met mijn coach kon ik aan de slag gaan met het maken van mijn finale concept aan de hand van onderstaande core project statement.
 
 **How can I make sure that the objects on display in the museum don’t end up in the shadows and corners of the museum while not interfering with the films and stories on display in order to accommodate every visitor of the museum?**
 
-Bovenstaand probleem wil ik gaan oplossen door (sommige) objecten in het museum als het ware tot leven te brengen. Zo worden deze objecten dynamischer en springen ze meer in het oog, ook kan er aan de hand van video en/of geluid een breder verhaal verteld worden over deze objecten.
+Bovenstaand probleem wil ik gaan oplossen door (sommige) objecten in het museum te gaan betrekken in het verhaal die verteld wordt. Zo worden de encounter kiosken omgevormd tot een ontmoetingsplek waar je ook weer wat bijleert over de objecten die bij het verhaal passen.
 
-De bedoeling is om belangrijke objecten met een speciale achtergrond voor te stellen aan de hand van een 3D model. Deze objecten worden volledig nagemaakt in een 3D omgeving, zo kunnen bezoekers inzoomen op kleine details, een cross section zien van bepaalde voorwerpen of enkele voorwerpen in actie zien. Deze 3d models worden ondersteund door bijgevoegde tekst of spraak die de werking, verhaal of feitjes van het object uitleggen.
+De bedoeling is om bij de encounter kiosken mensen kennis te laten maken aan een persoon die de eerste wereldoorlog zelf meemaakte. Hij/zij verteld over zijn/haar ervaringen in deze oorlog terwijl een video dit verhaal ondersteund aan de hand van visuals en geluid. 
+
+bij ieder verhaal passen er een aantal objecten die tentoongesteld worden bij de kiosken. Zo is er bijvoorbeeld een verhaal over de eerste gasaanval in Ieper die leidt tot de evolutie van de gasmaskers. Hier worden dan allerlei verschillende gasmaskers tentoongesteld om zo de mensen volledig in het verhaal mee te slepen.
+
+Na het bekijken van de encounter video krijgen mensen de kans om nog meer details bij te leren over de bijhorende objecten. Zo kunnen ze de objecten die tentoongesteld worden aanklikken op het scherm waarna er een 3D model van het object beschikbaar wordt. Hier kunnen mensen op inzoomen of ronddraaien maar vooral enkele interessante feiten leren kennen over het tentoongestelde item.
+
+Op deze manier kan ik de kiosken die eerst niet zo meeslepend of interactief waren omvormen tot een punt die bezoekers mee kan nemen in een verhaal terwijl ze op het zelfde moment voorgesteld worden aan objecten uit het museum die anders in de schaduw zouden verdwijnen.
+
+
+## Research
+
+Om me helemaal te kunnen plaatsen in de wereld van installaties deed ik heel wat research om er voor te zorgen dat mijn installatie gebruiksvriendelijk, uitnodigend en meeslepend is.
+
+Hierdoor deed ik onderzoek naar installatie design en storytelling en interacties, op pinterest zijn er heel wat installaties te vinden die meer doen dan een video tonen door interactie met de bezoeker te gaan stimuleren.
+
+* Een digitaal bezoekersboek waar je met een veer en middeleeuws geschrift een boodschap kan achterlaten
+* Fysieke triggers die een verhaal moeten starten
+* Een verhaal zelf gaan besturen door gebruikers keuzes te geven.
+* emoties en beweging van het publiek verwerken in het verhaal.
+
+Aangezien ik de bezoekers echt wil onderdompelen in een interactief en immersive verhaal om zo hun interesse in de bijhorende objecten te verhogen zou storytelling ook een belangrijk stuk spelen in dit project.
+
+* Gebruik visuals die je verhaal versterken in plaats van herhalen wat er al gezegd werd.
+* Gebruik de zintuigen van de bezoekers om details rond het verhaal te versterken, zo kunnen ze de verschillende stimuli van het verhaal echt meemaken.
+* Vertel een persoonlijk verhaal/door de ogen van een karakter
+* Create suspense: zorg er voor dat er een conflict en plot in je verhaal zit om de kijkers in spanning te houden.
+* Zorg voor een chronologische opbouw die opbouwt tot een climactisch einde
+* Breng karakters in het verhaal tot leven
+* Show don't tell: probeer zo veel mogelijk te tonen ipv vertellen
+
+
+## Inspiratie
+
+Om een video te maken die bij het verhaal en de tijd van het museum past besloot ik om inspiratie op te doen bij verschillende documentaires, verslagen en historische series. 
+
+Zo zocht ik voorbeelden rond het animeren van maps, tot leven brengen van afbeeldingen en tijdlijnen. Een grote inspiratiebron was een youtube serie van VOX die heel vaak gebruik maakt van animated maps iets wat ik heel interessant en leuk vind om een verhaal mee te vertellen.
+
+[VOX atlas/animated maps](https://www.youtube.com/watch?v=L7INxfISGFs&list=PLJ8cMiYb3G5e4MOmzf-piIWQb4INRW18g&index=2)
+[usage of old footage](https://www.youtube.com/watch?v=5HRU5yonyK8&list=LL&index=4&t=164s)
+[animating images](https://www.youtube.com/watch?v=7a_u5w6q5KE&list=LL&index=8&t=77s)
+
+## Styleframes
+
+Om de stijl van de video vast te leggen werden er 2 styleframes gemaakt, deze zijn handig bij het verdere design van de videos maar zeker ook om een eerste beeld te creëeren als rferentiepunt.
+
+<img width="866" alt="image" src="https://user-images.githubusercontent.com/91077563/213686689-9596d5a3-d579-4e1f-990b-c8d2a0a7214c.png">
+<img width="871" alt="image" src="https://user-images.githubusercontent.com/91077563/213686722-7ea44e89-a150-48b0-8be2-49165a93e08d.png">
+
+
+## Beeldmateriaal en bronnen
+
+Aangezien de video mensen moet informeren over de eerste wereldoorlog is het belangrijk dat gebruikte beelden duidelijk, authentiek en meeslepend zijn. De video moet ook historisch correct zijn waardoor het belangrijk was om een aantal betrouwbare bronnen te vinden waaruit ik beeldmateriaal en informatie kon halen.
+
+Na heel wat research kwam ik uiteindelijk uit bij een aantal archieven die heel wat materiaal uit deze periode hadden bijgehouden. Zo werden de sites van het IWM en de National Archives catalog mijn meest bezochte sites deze week.
+
+[IWM](https://www.iwm.org.uk/)
+[National Archives](https://catalog.archives.gov/)
+
+
+## Vooruitgang 
+
+### Concept finaliseren
+Het begin van deze week stond nog volledig in thema van de concept bepaling, het bezoek aan het IFFM had een goede onderzoeksvraag opgeleverd maar er moest nog heel wat gewerkt worden aan het concept zelf. 
+
+Het centrale idee "Er voor zorgen dat objecten weer meer in de belangstelling komen" was een goede oplossing maar de manier waarop moest nog enorm verbeterd worden. Dit wees zich ook uit op het coaching gesprek begin deze week waar ik de tip kreeg om alles nog eens goed op 1 lijn te zetten om zo een volledig doordacht concept te kunnen ontwikkelen.
+
+Om het hele bezoek in een handig overzicht te gieten werkte ik met touch points, zo kon ik de flow van een huidig bezoek gaan overlopen en aanpassen waar nodig. 
+
+Op deze manier kwam ik uiteindelijk bij de finale flow voor mijn aangepaste bezoek.
+
+<img width="919" alt="image" src="https://user-images.githubusercontent.com/91077563/213688821-21061e0d-162b-4361-b087-68e2dabbbb91.png">
+
+### Aanzet video
+
+Om het maken van de video vlot te laten verlopen werd er op voorhand een script opgesteld, dit script hoort bij het 3de ontmoetingspunt in het museum en verteld over de eerste gasaanvallen. Deze aanvallen worden verteld vanuit het standpunt van een soldaat die je alles verteld over zijn ervaringen.
+
+<img width="718" alt="image" src="https://user-images.githubusercontent.com/91077563/213689173-66e5b5a1-ab0a-4a09-b9fd-d9fe0ece29f5.png">
+
+Dit script werd ingelezen en zo gebruikt om de tempo van de video te gaan bepalen, aan de hand van de styleframes kon de stijl van de video ook verder uitgewerkt worden.
+
+### voorlopige resultaten
+
+[video iteratie 1](https://youtu.be/Q1G4BROM_Pw)
+[video iteratie 2](https://youtu.be/BCp1F8Ec5AM)
