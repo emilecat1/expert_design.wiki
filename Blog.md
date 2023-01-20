@@ -100,7 +100,7 @@ Op deze manier kan ik de kiosken die eerst niet zo meeslepend of interactief war
 
 Om me helemaal te kunnen plaatsen in de wereld van installaties deed ik heel wat research om er voor te zorgen dat mijn installatie gebruiksvriendelijk, uitnodigend en meeslepend is.
 
-Hierdoor deed ik onderzoek naar installatie design en storytelling en interacties, op pinterest zijn er heel wat installaties te vinden die meer doen dan een video tonen door interactie met de bezoeker te gaan stimuleren.
+Hierdoor deed ik onderzoek naar installatie design, storytelling en interacties, op pinterest zijn er heel wat installaties te vinden die meer doen dan een video tonen door interactie met de bezoeker te gaan stimuleren.
 
 * Een digitaal bezoekersboek waar je met een veer en middeleeuws geschrift een boodschap kan achterlaten
 * Fysieke triggers die een verhaal moeten starten
