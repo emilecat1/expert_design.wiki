@@ -277,7 +277,9 @@ Om de gebruikers een vlotte ervaring te bezorgen is het belangrijk om een duidel
 
 Voor ik begon aan het opbouwen van de user interface ging ik aan de slag in Figjam om een duidelijke flow in elkaar te steken voor de experience. 
 
-> beknopte versie flow
+
+beknopte versie flow
+
 **flow verhaal ontdekken**
 * Gebruiker komt aan bij personal encounter kiosk en scant bandje.
 * Telefoon bovenop kiosk begint te rinkelen
