@@ -178,6 +178,13 @@ Dit script werd ingelezen en zo gebruikt om de tempo van de video te gaan bepale
 
 # Week 3
 
+## peer feedback
+
+Deze week waren er 2 peer feedback momenten, het ene moment was met onze klas waar we ons voorlopige project konden voorstellen en zo wat feedback ontvangen maar ook feedback geven aan klasgenoten. 
+
+Bij het 2de feedback moment was het de bedoeling om eerstejaars verder te helpen met hun integration opdracht. 
+Jammer genoeg viel dit een klein beetje in het water door een communicatie fout waardoor de Nederlandse klas geen mail ontving met alle links naar de projecten van de eerstejaars. Na wat rond te sturen kon ik toch de links bemachtigen waardoor ik iets later dan gepland feedback kon geven. Dit zorgde er voor dat de meeste punten al aangehaald werden door mijn medestudenten maar ik liet bij ieder project toch nog wat feedback achter over allerlei verschillende zaken.
+
 ## Afwerken video
 
 In het begin van week 3 werd de video rond de eerste gasaanvallen afgewerkt. Ik besloot om een voice actor in te huren via fiverr om zo het script in te laten lezen, op deze manier komt de video nog net ietsje professioneler over. 
@@ -203,6 +210,7 @@ Aangezien de 3d scene dient als een soort van AR overlay was het de bedoeling om
 ![image](https://user-images.githubusercontent.com/91077563/215082296-ef1686ce-16ea-4e76-88c3-f8f6642c5af6.png)
 ![Screenshot 2023-01-24 at 17 16 01](https://user-images.githubusercontent.com/91077563/215082514-4d41a4b0-dad0-4b0a-ba1d-077cbe0cce28.png)
 
+De pilaren en bogen werden aangemaakt aan de hand van referentiemateriaal en omgevormd tot een muur met de array modifier.
 
 ### installaties
 
@@ -211,6 +219,106 @@ Om in de stijl te blijven van het museum werd er besloten om te werken rond best
 <img width="958" alt="image" src="https://user-images.githubusercontent.com/91077563/215080672-5b34e281-b7ff-418b-b427-fb08eac7abdd.png">
 
 ![render3](https://user-images.githubusercontent.com/91077563/215080508-452f8fea-594a-446c-9346-8c79ce4505c2.png)
+
+
+Ook de kiosk waar de bezoekers de videos te zien krijgen werd nagemaakt in de 3D omgeving, zo kn ik deze gaan gebruiken om de ervaring van bezoekers volledig weer te geven. 
+
+De kiosk bouwt verder op de bestaande kiosken in het museum maar werd wel aangepast om bij de algemene stijl van de scene te blijven.
+Boven op iedere kiosk is er een telefoon te vinden, deze telefoon rinkelt wanneer de gebruikers hun RFID bandje scannen. Wanneer de gebruikers vervolgens de telefoon opnemen begint de video te spelen en horen de bezoekers het verhaal die de soldaat verteld. 
+
+![image](https://user-images.githubusercontent.com/91077563/215084757-04a14109-571c-4a54-a541-8ad2064e7053.png)
+![image](https://user-images.githubusercontent.com/91077563/215085216-789d89c9-287b-456b-85fb-779e1d435b2c.png)
+
+### maken van objecten
+
+Om de verschillende vitrines te vullen met historische objecten die bij het bijhorende verhaal passen moest er heel wat model werk gebeuren. 
+De meeste models werden gemaakt aan de hand van historische referentie afbeeldingen. Zo kon ik de tentoongestelde objecten zo echt mogelijk weergeven. 
+
+<img width="264" alt="Screenshot 2023-01-26 at 13 35 27" src="https://user-images.githubusercontent.com/91077563/215087587-86aafaeb-de9f-41aa-8054-bff98bb30352.png">
+
+![image](https://user-images.githubusercontent.com/91077563/215088335-90b03b38-5928-4ce4-9f85-71d149b984eb.png)
+
+
+### cloth simulations en Kaedim
+
+Aangezien dit project een mockup video zal bevatten die de flow van het hele idee moet uitleggen was het belangrijk dat de main items(gasmaskers) heel goed gemaakt werden. Zo kan ik deze maskers gebruiken om informatie weer te geven, gebruikers te laten zoomen en draaien aan het model etc. 
+
+aangezien de gasmaskers die ik wou maken bestaan uit stof besloot ik om een aantal experimenten uit te voeren met de cloth physics en simple deform modifier. Na wat proberen kwam ik te weten dat dit een moeilijk process zou worden en door de tijdsdruk dus beter zocht voor een andere oplossing.
+
+Zo begon ik te zoeken hoe ik deze maskers zo realistisch mogelijk in beeld kan brengen en uiteindelijk stuitte ik op Kaedim, een nieuwe AI tool die aan de han van referentie afbeeldingen 3D models kan genereren. 
+
+Ik was redelijk sceptisch over de kwaliteit van de geproduceerde models maar besloot om het toch eens uit te proberen. Tot mijn grote verassing was de AI in staat om de referentie afbeelding nagenoeg perfect na te maken.
+
+
+![SBR1](https://user-images.githubusercontent.com/91077563/215089761-08a4fb75-f252-4c61-9ef8-3ae76023ad7c.jpeg)
+![Screenshot 2023-01-26 at 15 39 16](https://user-images.githubusercontent.com/91077563/215089808-a8ab7371-5908-4f81-a8ee-77a28a25f55a.png)
+
+De 2 andere gasmaskers die te vinden zijn in de scene zijn wel zelf gemaakt, zo gebruikte ik voor het Duitse gasmasker een vervormde versie van het AI masker samen met een nieuw filter systeem. 
+
+![image](https://user-images.githubusercontent.com/91077563/215090760-f8206c76-6758-428a-b4af-a932dc70a8bb.png)
+
+
+Het andere gasmasker, de 'hypo helmet' werd aangemaakt aan de hand van de cloth physics. Zo maakte ik een cube die heel ruw leek op een hypo helm die ik als het ware liet opblazen. Zo kreeg deze simpele kubus wat meer details zoals rimpels en plooien. 
+
+![image](https://user-images.githubusercontent.com/91077563/215090876-1e7fe267-2c80-4605-b60a-1015dfac193a.png)
+![image](https://user-images.githubusercontent.com/91077563/215090913-a709482f-201e-4b0d-b77b-834275a4fa0a.png)
+
+
+### texturing
+
+Om de objecten zo echt mogelijk te laten lijken werd er gewerkt met een aantal textures, deze textures kon ik vinden via de blenderkit add-on. Omdat de meeste textures niet direct perfect lijken werd er heel wat aangepast in de shader editor. De textures werden ook beter gemaakt aan de hand van Uv mapping waardoor ik een zo realistisch mogelijk resultaat kon verwerven.
+
+![image](https://user-images.githubusercontent.com/91077563/215091659-61e856ea-c487-438f-8fb1-1d934886365e.png)
+
+
+## flow en UI
+
+Om de gebruikers een vlotte ervaring te bezorgen is het belangrijk om een duidelijke flow en uitnodigende UI te hebben. Daarom was het maken van deze flow en UI ook een belangrijk stuk in dit project. 
+
+Voor ik begon aan het opbouwen van de user interface ging ik aan de slag in Figjam om een duidelijke flow in elkaar te steken voor de experience. 
+
+> beknopte versie flow
+**flow verhaal ontdekken**
+* Gebruiker komt aan bij personal encounter kiosk en scant bandje.
+* Telefoon bovenop kiosk begint te rinkelen
+* Bezoeker neemt telefoon van de horen
+* video wordt getriggerd en begint af te spelen
+* video loopt af en gaat over naar 3D scene
+
+**Flow interactieve interface**
+* woordje uitleg over wat de bezoeker hier kan doen
+* Bezoeker kan kiezen uit verschillende objecten om meer over te leren (duidelijk gemaakt met animaties)
+* Bezoeker klikt op object
+* Object wordt vergroot en bezoeker kan ronddraaien en zoomen (aangetoond met animatie)
+* Object bevat aantal info punten waarop bezoeker kan klikken om meer te leren
+* Ieder detail scherm van een masker heeft de optie om het masker op te zetten
+* Bezoeker klikt hierop en krijgt uitleg over het AR masker
+* Bezoeker kan terugkeren of doorgaan
+* Bij doorgaan krijgt bezoeker AR masker over eigen hoofd
+* Bezoeker kan hier terugkeren of een foto nemen van zichzelf
+* Bij foto nemen krijgt bezoeker uitleg (er wordt niets opgeslaan)
+* Bezoeker kan terugkeren of doorgaan
+* Bij doorgaan wordt er een foto genomen en kan bezoeker deze opslaan adhv een QR code
+
+<img width="805" alt="image" src="https://user-images.githubusercontent.com/91077563/215098796-cc5a6b9a-680e-4ffe-b0ee-5bc4a9e89462.png">
+
+Aangezien er nog steeds redelijk veel tijdsdruk was en ik de flow heel gedetailleerd uitwerkte besloot ik om het maken van wireframes over te slaan en de flow direct om te gieten in een deisgn. 
+
+Aan de hand verschillende iteraties kwam ik zo uiteindelijk bij de gewenste stijl en kon ik deze verder uitwerken in XD. Na het maken van deze iteraties besloot ik om alles te prototypen om zo een blik te krijgen op de flow en te kunnen beslissen waar er nog aanpassingen moesten gebeuren. 
+
+![image](https://user-images.githubusercontent.com/91077563/215099983-9c56f7f1-0b6b-4710-a386-f7a2251a8504.png)
+![image](https://user-images.githubusercontent.com/91077563/215100030-61821f48-9799-49f5-9f30-884d970f1223.png)
+
+
+## Nieuwe planning
+ 
+Aangezien ik in het begin van dit project heel wat tijd verloor en de deadline van het project al snel dichterbij komt  besloot ik om alles even op een rijtje te plaatsen en zo een nieuwe planning op te maken.
+
+Ik vroeg me af wat ik zeker af wil krijgen voor dit project en begon alles in te delen, zoals je ziet is de planning naar het eind van de week toe wat laag gelaten. Dit deed ik om zo alles die ik wil doen haalbaar te houden moesten er een aantal zaken langer duren dan verwacht had ik later op de week nog tijd om deze af te werken.
+
+![image](https://user-images.githubusercontent.com/91077563/215101301-5031b622-d66e-4fc7-bb03-a5a27bc7963b.png)
+
+
 
 
 
