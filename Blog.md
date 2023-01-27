@@ -195,7 +195,7 @@ Na het op punt stellen van de video werd er besloten om deze voorlopig te laten 
 
 ## 3D scene/AR overlay
 
-Ieder verhaal die verteld wordt moet de interesse in de bijhorende tentoongestelde objecten verhogen, om de gebruikers hierna volledig onder te dompelen in de geschiedenis en tentoongestelde objecten krijgen ze na iedere video de kans om interactief bezig te zijn met deze objecten. 
+Ieder verhaal die verteld wordt moet de interesse in de bijhorende tentoongestelde objecten verhogen, om de gebruikers hierna volledig onder te dompelen in de geschiedenis van de objecten krijgen ze na iedere video de kans om de objecten op een interactieve/immersive manier te ontdekken.
 
 Wanneer de video eindigt krijgen de bezoekers een AR overlay te zien, deze toont de vitrinekast die voor hun staat met een extra achtergrond. Via de UI worden bezoekers aangemaand om de objecten te gaan ontdekken. Zo kunnen ze dus op de 3d objecten gaan klikken, zoomen en swipen om allerlei informatie te vinden.
 
