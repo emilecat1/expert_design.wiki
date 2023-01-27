@@ -175,3 +175,42 @@ Dit script werd ingelezen en zo gebruikt om de tempo van de video te gaan bepale
 [video iteratie 1](https://youtu.be/Q1G4BROM_Pw)
 
 [video iteratie 2](https://youtu.be/BCp1F8Ec5AM)
+
+# Week 3
+
+## Afwerken video
+
+In het begin van week 3 werd de video rond de eerste gasaanvallen afgewerkt. Ik besloot om een voice actor in te huren via fiverr om zo het script in te laten lezen, op deze manier komt de video nog net ietsje professioneler over. 
+
+Na het op punt stellen van de video werd er besloten om deze voorlopig te laten zoals het is, er kunnen nog steeds meer details toegevoegd worden aan de video maar om alles haalbaar te kunnen houden moest ik dringend beginnen focussen op de flow en ui van de installatie maar ook het 3d modellen van mijn scene. als er op het eind van dit project nog tijd over is voeg ik nog extra details toe aan de video.
+
+[voorlopige final video](https://youtu.be/WKNwPr4efx4)
+
+## 3D scene/AR overlay
+
+Ieder verhaal die verteld wordt moet de interesse in de bijhorende tentoongestelde objecten verhogen, om de gebruikers hierna volledig onder te dompelen in de geschiedenis en tentoongestelde objecten krijgen ze na iedere video de kans om interactief bezig te zijn met deze objecten. 
+
+Wanneer de video eindigt krijgen de bezoekers een AR overlay te zien, deze toont de vitrinekast die voor hun staat met een extra achtergrond. Via de UI worden bezoekers aangemaand om de objecten te gaan ontdekken. Zo kunnen ze dus op de 3d objecten gaan klikken, zoomen en swipen om allerlei informatie te vinden.
+
+Hiernaast is er ook een functie om de maskers via een AR filter op te zetten. Zo kunnen bezoekers zichzelf in de plaats van de soldaat zetten die de gasmaskers moest dragen. De gebruikers kunnen hier ook een foto nemen en via een QR code laten opslaan in hun gsm.
+
+## Aanzet 3D scene
+
+### omgeving
+
+Aangezien de 3d scene dient als een soort van AR overlay was het de bedoeling om de omgeving die gebruikers zien te laten lijken op het museum waarin ze rondlopen. Zo werd er besloten om te gaan werken rond de gotische stijl van de lakenhallen waarin het museum gevestigd is.
+
+![image](https://user-images.githubusercontent.com/91077563/215082296-ef1686ce-16ea-4e76-88c3-f8f6642c5af6.png)
+![Screenshot 2023-01-24 at 17 16 01](https://user-images.githubusercontent.com/91077563/215082514-4d41a4b0-dad0-4b0a-ba1d-077cbe0cce28.png)
+
+
+### installaties
+
+Om in de stijl te blijven van het museum werd er besloten om te werken rond bestaande vitrines die in het museum te vinden zijn. Zo krijgen worden de vitrines opgebouwd uit hout en krijgen ze de kenmerkende rode accenten en schuine lijnen die overal in het museum terug te vinden zijn.
+
+<img width="958" alt="image" src="https://user-images.githubusercontent.com/91077563/215080672-5b34e281-b7ff-418b-b427-fb08eac7abdd.png">
+
+![render3](https://user-images.githubusercontent.com/91077563/215080508-452f8fea-594a-446c-9346-8c79ce4505c2.png)
+
+
+
