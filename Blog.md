@@ -338,7 +338,7 @@ Bij het animeren van de UI werd er niet alleen gelet op timing en micro animatie
 ### After Effects Beta
 Tijdens het interactieve gedeelte van de ervaring krijgen bezoekers de kans om de maskers zelf aan te trekken, om dit zo goed mogelijk weer te geven in de clickthrough video werd er gewerkt met 3D gasmaskers die geanimeerd moesten worden.
 
-Aangezien het momenteel nog niet mogelijk is om makkelijk met 3D modellen te werken in After Effects besloot ik om op zoek te gaan naar een alternatieve methode. Tijdens mijn research kwam ik te weten dat After Effects Beta sinds kort Native 3D objects support. Uiteindelijk ging ik hiermee dus aan de slag om 3d models te importeren.
+Aangezien het momenteel nog niet mogelijk is om makkelijk met 3D modellen te werken in After Effects besloot ik om op zoek te gaan naar een alternatieve methode. Tijdens mijn research kwam ik te weten dat After Effects Beta sinds kort Native 3D objects support dit maakt het dus mogelijk om 3D objecten te importeren en animeren met After Effects.
 
 <img width="396" alt="image" src="https://user-images.githubusercontent.com/91077563/215883694-9338c342-7b26-408e-a7a1-c57db52185d3.png">
 
