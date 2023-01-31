@@ -304,9 +304,7 @@ beknopte versie flow
 
 <img width="805" alt="image" src="https://user-images.githubusercontent.com/91077563/215098796-cc5a6b9a-680e-4ffe-b0ee-5bc4a9e89462.png">
 
-Aangezien er nog steeds redelijk veel tijdsdruk was en ik de flow heel gedetailleerd uitwerkte besloot ik om het maken van wireframes over te slaan en de flow direct om te gieten in een deisgn. 
-
-Aan de hand verschillende iteraties kwam ik zo uiteindelijk bij de gewenste stijl en kon ik deze verder uitwerken in XD. Na het maken van deze iteraties besloot ik om alles te prototypen om zo een blik te krijgen op de flow en te kunnen beslissen waar er nog aanpassingen moesten gebeuren. 
+Na het maken van de flow werd er aan de slag gegaan in Adobe XD om een user interface op te maken. Aan de hand verschillende iteraties kwam ik zo uiteindelijk bij de gewenste stijl en kon ik deze verder uitwerken in XD. Na het maken van deze iteraties besloot ik om alles te prototypen om zo een blik te krijgen op de flow en te kunnen beslissen waar er nog aanpassingen moesten gebeuren. 
 
 ![image](https://user-images.githubusercontent.com/91077563/215099983-9c56f7f1-0b6b-4710-a386-f7a2251a8504.png)
 ![image](https://user-images.githubusercontent.com/91077563/215100030-61821f48-9799-49f5-9f30-884d970f1223.png)
@@ -314,12 +312,43 @@ Aan de hand verschillende iteraties kwam ik zo uiteindelijk bij de gewenste stij
 
 ## Nieuwe planning
  
-Aangezien ik in het begin van dit project heel wat tijd verloor en de deadline van het project al snel dichterbij komt  besloot ik om alles even op een rijtje te plaatsen en zo een nieuwe planning op te maken.
-
-Ik vroeg me af wat ik zeker af wil krijgen voor dit project en begon alles in te delen, zoals je ziet is de planning naar het eind van de week toe wat laag gelaten. Dit deed ik om zo alles die ik wil doen haalbaar te houden moesten er een aantal zaken langer duren dan verwacht had ik later op de week nog tijd om deze af te werken.
+Aangezien de deadline van het project al wat dichterbij komt besloot ik om nog eens een nieuwe planning op te maken om zo het overzicht over alles wat nog moet gebeuren te behouden. Zoals je ziet is de planning naar het eind van de week toe wat leeg gelaten. Dit deed ik om zo alles die ik wil doen haalbaar te houden moesten er een aantal zaken langer duren dan verwacht had ik later op de week nog tijd om deze af te werken.
 
 ![image](https://user-images.githubusercontent.com/91077563/215101301-5031b622-d66e-4fc7-bb03-a5a27bc7963b.png)
 
+
+# Week 4
+
+## Animeren UI en 3D scene
+
+Na het finaliseren van de UI werd deze voorbereid in XD om in After effects te animeren, samen met de geanimeerde 3D scene vormt dit het interactieve gedeelte van de ervaring. 
+
+Bezoekers krijgen de kans om de objecten die voor hun tentoongesteld zijn van dichtbij te bekijken aan de hand van de AR overlay.
+Zo kunnen bezoekers de objecten aanklikken, vergroten en ronddraaien, op de objecten zijn er delen waar er meer info gevonden kan worden.
+
+Bij het animeren van de UI werd er niet alleen gelet op timing en micro animaties maar ook op sound design. Door het doortrekken van de muziek die tijdens de video afspeelt blijven bezoekers 'immersed' in het verhaal, ook de kleine sound effects die doorheen de video te horen zijn worden ook gebruikt bij het navigeren van het interactieve gedeelte.
+
+https://user-images.githubusercontent.com/91077563/215879331-54cc59e3-7cd1-416c-acfa-cac993827c6d.mov
+
+
+
+
+voorbereiden
+animeren
+microanimatie
+
+
+## Facetracking
+
+geotracker
+ae beta
+3d models in ae
+
+
+## rotoscoping?
+
+
+## In the future
 
 
 
