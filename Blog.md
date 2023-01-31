@@ -357,6 +357,17 @@ Het enige wat nu nog moest gebeuren was het 3D masker linken aan de null layer o
 <img width="1678" alt="Screenshot 2023-01-30 at 13 54 37" src="https://user-images.githubusercontent.com/91077563/215883778-f8e38966-fab8-43aa-9b13-79b1c9e75bb0.png">
 
 
+## Final installation
+
+Na het afwerken van de clickthrough video werd ook de 3D render van de installatie zelf afgewerkt de kiosk die eerder vernoemd werd wordt geplaatst in een omgeving die het museum voorstelt. zo kan er een volledig beeld geschept worden rond de installatie.
+![instalaltionFinal](https://user-images.githubusercontent.com/91077563/215896594-2d1cf272-7f50-41e7-8145-2d81538eef0a.png)
+
+Wanneer bezoekers hun bandje scannen aan de kiosk gaat de telefoon over, wanneer de bezoekers deze van de haak nemen begint de video te spelen. Na het kijken van de video kunnen de bezoekers de telefoon terug leggen om gebruik te maken van het interactieve scherm.
+
+ 
+
+
+
 
 ## In the future
 
