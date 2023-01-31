@@ -346,7 +346,7 @@ Aangezien het momenteel nog niet mogelijk is om makkelijk met 3D modellen te wer
 
 ### GeoTracker
 
-Aangezien het handmatig animeren van een masker enorm veel tijd in beslag zou nemen werd er gezocht naar een manier om een gezicht te tracken in AE, zo kwam ik uit bij GeoTracker een plugin die het mogelijk maakt om heel eenvoudig footage te analyseren en zo 3D objecten aan te linken.
+Aangezien het handmatig animeren van een masker enorm veel tijd in beslag zou nemen werd er gezocht naar een manier om een gezicht te tracken in AE, zo kwam ik uit bij GeoTracker een plugin die het mogelijk maakt om heel eenvoudig footage te analyseren en tracken.
 
 De plugin komt met een paar primitive vormen waarmee je video kan analyseren zoals ene kubus en cylinder maar, een gezicht is jammergenoeg wat complexer dan deze vormen. Gelukkig heet de plugin een functie waarmee je 3D models kan importen zoals een model van een hoofd. Hiermee kun je dan de footage gaan analyseren waarna je een nul layer kan exporteren die de beweging van het gezicht volgt.
 
