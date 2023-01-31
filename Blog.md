@@ -324,28 +324,38 @@ Aangezien de deadline van het project al wat dichterbij komt besloot ik om nog e
 Na het finaliseren van de UI werd deze voorbereid in XD om in After effects te animeren, samen met de geanimeerde 3D scene vormt dit het interactieve gedeelte van de ervaring. 
 
 Bezoekers krijgen de kans om de objecten die voor hun tentoongesteld zijn van dichtbij te bekijken aan de hand van de AR overlay.
-Zo kunnen bezoekers de objecten aanklikken, vergroten en ronddraaien, op de objecten zijn er delen waar er meer info gevonden kan worden.
+Zo kunnen bezoekers de objecten aanklikken, vergroten en ronddraaien. Op de objecten zijn er delen waar er meer info gevonden kan worden door de markeringen aan te klikken.
 
-Bij het animeren van de UI werd er niet alleen gelet op timing en micro animaties maar ook op sound design. Door het doortrekken van de muziek die tijdens de video afspeelt blijven bezoekers 'immersed' in het verhaal, ook de kleine sound effects die doorheen de video te horen zijn worden ook gebruikt bij het navigeren van het interactieve gedeelte.
+Bij het animeren van de UI werd er niet alleen gelet op timing en micro animaties maar ook op sound design. Door het doortrekken van de muziek die tijdens de video afspeelt blijven bezoekers 'immersed' in het verhaal, ook de kleine geluiden die te horen zijn bij de clickthrough van de UI dragen bij tot de gehele ervaring.
 
-https://user-images.githubusercontent.com/91077563/215879331-54cc59e3-7cd1-416c-acfa-cac993827c6d.mov
+<img width="1665" alt="image" src="https://user-images.githubusercontent.com/91077563/215880187-94451fcd-352e-43a1-9502-742094a6eca2.png">
 
-
-
-
-voorbereiden
-animeren
-microanimatie
+![image](https://user-images.githubusercontent.com/91077563/215880706-67de8a2e-acc0-4bef-97ff-b3d46a27840b.png)
 
 
-## Facetracking
+## Facetracking 
 
-geotracker
-ae beta
-3d models in ae
+### After Effects Beta
+Tijdens het interactieve gedeelte van de ervaring krijgen bezoekers de kans om de maskers zelf aan te trekken, om dit zo goed mogelijk weer te geven in de clickthrough video werd er gewerkt met 3D gasmaskers die geanimeerd moesten worden.
+
+Aangezien het momenteel nog niet mogelijk is om makkelijk met 3D modellen te werken in After Effects besloot ik om op zoek te gaan naar een alternatieve methode. Tijdens mijn research kwam ik te weten dat After Effects Beta sinds kort Native 3D objects support. Uiteindelijk ging ik hiermee dus aan de slag om 3d models te importeren.
+
+<img width="396" alt="image" src="https://user-images.githubusercontent.com/91077563/215883694-9338c342-7b26-408e-a7a1-c57db52185d3.png">
 
 
-## rotoscoping?
+
+### GeoTracker
+
+Aangezien het handmatig animeren van een masker enorm veel tijd in beslag zou nemen werd er gezocht naar een manier om een gezicht te tracken in AE, zo kwam ik uit bij GeoTracker een plugin die het mogelijk maakt om heel eenvoudig footage te analyseren en zo 3D objecten aan te linken.
+
+De plugin komt met een paar primitive vormen waarmee je video kan analyseren zoals ene kubus en cylinder maar, een gezicht is jammergenoeg wat complexer dan deze vormen. Gelukkig heet de plugin een functie waarmee je 3D models kan importen zoals een model van een hoofd. Hiermee kun je dan de footage gaan analyseren waarna je een nul layer kan exporteren die de beweging van het gezicht volgt.
+
+Het enige wat nu nog moest gebeuren was het 3D masker linken aan de null layer om zo een werkende face track te krijgen.
+
+![image](https://user-images.githubusercontent.com/91077563/215884463-a57e4dc1-d603-4a7d-b5e0-49497dc768a7.png)
+
+<img width="1678" alt="Screenshot 2023-01-30 at 13 54 37" src="https://user-images.githubusercontent.com/91077563/215883778-f8e38966-fab8-43aa-9b13-79b1c9e75bb0.png">
+
 
 
 ## In the future
