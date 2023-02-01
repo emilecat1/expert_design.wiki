@@ -369,8 +369,3 @@ Wanneer bezoekers hun bandje scannen aan de kiosk gaat de telefoon over, wanneer
 
 
 
-## In the future
-
-
-
-
