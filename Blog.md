@@ -365,7 +365,9 @@ Na het afwerken van de clickthrough video werd ook de 3D render van de installat
 Wanneer bezoekers hun bandje scannen aan de kiosk gaat de telefoon over, wanneer de bezoekers deze van de haak nemen begint de video te spelen. Na het kijken van de video kunnen de bezoekers de telefoon terug leggen om gebruik te maken van het interactieve scherm.
 
  
+#Final result
 
+[In Flanders Fields Experience](https://www.youtube.com/watch?v=_3pH3JC05n8&feature=youtu.be)
 
 
 
